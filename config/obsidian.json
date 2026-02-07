@@ -1,0 +1,8 @@
+{
+  "vault_path": "",
+  "output_folder": "Fast News",
+  "use_callouts": true,
+  "generate_wikilinks": true,
+  "date_format": "YYYY-MM-DD",
+  "archive_folder": "Archive"
+}

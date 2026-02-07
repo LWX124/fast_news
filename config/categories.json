@@ -1,0 +1,29 @@
+{
+  "categories": [
+    {
+      "id": "politics",
+      "name": "政治政策",
+      "keywords": ["政策", "政治", "法规", "监管", "policy", "regulation", "government", "法案", "立法"]
+    },
+    {
+      "id": "finance",
+      "name": "金融",
+      "keywords": ["金融", "股票", "投资", "crypto", "finance", "stock", "investment", "加密货币", "区块链", "blockchain"]
+    },
+    {
+      "id": "ai_tools",
+      "name": "AI工具",
+      "keywords": ["AI", "人工智能", "机器学习", "LLM", "GPT", "Claude", "模型", "Gemini", "Copilot", "agent"]
+    },
+    {
+      "id": "user_needs",
+      "name": "用户需求",
+      "keywords": ["需求", "痛点", "问题", "求助", "how to", "help", "looking for", "recommend", "推荐"]
+    },
+    {
+      "id": "tool_trends",
+      "name": "工具趋势",
+      "keywords": ["trending", "热门", "新品", "launch", "发布", "Product Hunt", "Show HN", "新工具"]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "default_days": 2,
+  "max_days": 30,
+  "sources": {
+    "x": {
+      "enabled": true,
+      "api": "xai",
+      "fallback": "twitter_v2"
+    },
+    "reddit": {
+      "enabled": true,
+      "api": "oauth",
+      "fallback": ["public_json", "web_search"]
+    },
+    "hackernews": {
+      "enabled": true
+    },
+    "producthunt": {
+      "enabled": true
+    },
+    "toolify": {
+      "enabled": true
+    }
+  },
+  "api_keys": {
+    "xai_api_key": "",
+    "twitter_bearer_token": "",
+    "reddit_client_id": "",
+    "reddit_client_secret": "",
+    "producthunt_api_key": ""
+  },
+  "cache": {
+    "enabled": true,
+    "ttl_hours": 1
+  }
+}

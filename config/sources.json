@@ -1,0 +1,119 @@
+{
+  "x": {
+    "name": "X (Twitter)",
+    "icon": "🐦",
+    "description": "从 X/Twitter 关注列表获取动态",
+    "apis": {
+      "xai": {
+        "name": "xAI API",
+        "endpoint": "https://api.x.ai/v1",
+        "requires": ["xai_api_key"],
+        "priority": 1
+      },
+      "twitter_v2": {
+        "name": "Twitter API v2",
+        "endpoint": "https://api.twitter.com/2",
+        "requires": ["twitter_bearer_token"],
+        "priority": 2
+      }
+    },
+    "rate_limit": {
+      "requests_per_minute": 60
+    },
+    "cache_ttl_minutes": 30
+  },
+  "reddit": {
+    "name": "Reddit",
+    "icon": "🔴",
+    "description": "从 Reddit 获取热门帖子",
+    "apis": {
+      "oauth": {
+        "name": "Reddit OAuth API",
+        "endpoint": "https://oauth.reddit.com",
+        "requires": ["reddit_client_id", "reddit_client_secret"],
+        "priority": 1
+      },
+      "public_json": {
+        "name": "Reddit Public JSON",
+        "endpoint": "https://www.reddit.com",
+        "requires": [],
+        "priority": 2
+      },
+      "web_search": {
+        "name": "Web Search Fallback",
+        "requires": [],
+        "priority": 3
+      }
+    },
+    "default_subreddits": [
+      "technology",
+      "programming",
+      "MachineLearning",
+      "artificial",
+      "LocalLLaMA",
+      "ChatGPT",
+      "ClaudeAI"
+    ],
+    "cache_ttl_minutes": 15
+  },
+  "hackernews": {
+    "name": "HackerNews",
+    "icon": "🔶",
+    "description": "从 Hacker News 获取热门文章",
+    "apis": {
+      "firebase": {
+        "name": "HN Firebase API",
+        "endpoint": "https://hacker-news.firebaseio.com/v0",
+        "requires": [],
+        "priority": 1
+      }
+    },
+    "endpoints": {
+      "top": "topstories",
+      "new": "newstories",
+      "best": "beststories",
+      "ask": "askstories",
+      "show": "showstories"
+    },
+    "default_limit": 30,
+    "cache_ttl_minutes": 10
+  },
+  "producthunt": {
+    "name": "ProductHunt",
+    "icon": "🚀",
+    "description": "从 Product Hunt 获取新产品",
+    "apis": {
+      "graphql": {
+        "name": "ProductHunt GraphQL API",
+        "endpoint": "https://api.producthunt.com/v2/api/graphql",
+        "requires": ["producthunt_api_key"],
+        "priority": 1
+      },
+      "web_scrape": {
+        "name": "Web Scraping Fallback",
+        "requires": [],
+        "priority": 2
+      }
+    },
+    "cache_ttl_minutes": 60
+  },
+  "toolify": {
+    "name": "Toolify",
+    "icon": "🤖",
+    "description": "从 Toolify 获取 AI 工具趋势",
+    "apis": {
+      "web_scrape": {
+        "name": "Web Scraping",
+        "endpoint": "https://www.toolify.ai",
+        "requires": [],
+        "priority": 1
+      }
+    },
+    "categories": [
+      "trending",
+      "new",
+      "top-rated"
+    ],
+    "cache_ttl_minutes": 120
+  }
+}
